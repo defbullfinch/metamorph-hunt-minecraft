@@ -17,5 +17,6 @@ public class MetamorphHunt implements ModInitializer {
 	public void onInitialize() {
 		ModEntities.initialize();
 		LOGGER.info("Metamorph Hunt: мод завантажено");
+		ModItems.initialize();
 	}
 }
